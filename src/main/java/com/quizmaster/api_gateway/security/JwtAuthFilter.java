@@ -47,6 +47,7 @@ public class JwtAuthFilter extends OncePerRequestFilter {
             "/api/v1/auth/refresh",
             "/api/v1/auth/forgot-password",
             "/api/v1/auth/reset-password",
+            "/api/v1/auth/password-reset/**",
             "/oauth2/**",
             "/login/oauth2/**",
             "/actuator/health",
